@@ -17,7 +17,7 @@
 
 I build **generative AI systems that are controlled, grounded and measurable**: not just a chatbot calling an API, but the orchestration, retrieval, guardrails and evaluation around it.
 
-- 🧭 **Technical lead for 1 year** at **AriMayi** (Île-de-France), where I designed the architecture of an AI education platform and led the team that built it, from user stories to final integration.
+- 🧭 **Technical lead for 1 year** (Île-de-France), where I designed the architecture of an AI platform and led the team that built it, from user stories to final integration.
 - 🧠 Strongest in **LLM orchestration, RAG / GraphRAG, prompt engineering, NLP**, and the microservices that run them in production.
 - 🎓 **M.Sc. in AI & Data Science** (excellence track, Université Moulay Ismail), and **ranked first in my class** for the B.Sc. in AI & Data Science.
 - 🌍 French (C1) · English (C1) · Arabic (native)
