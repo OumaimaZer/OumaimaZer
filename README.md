@@ -116,7 +116,7 @@ Real-time webcam attendance (OpenCV, face_recognition), lie detection from facia
 
 | When | Role | Where |
 |---|---|---|
-| **Nov 2025 to Nov 2026** | **AI technical lead** (architecture, development, project management): designed the microservices architecture (LLM orchestrator, prompt engineering, RAG/GraphRAG, backend, frontend), led planning and the team, built OCR and RAG pipelines | AriMayi · Île-de-France |
+| **Nov 2025 to Nov 2026** | **AI technical lead** (architecture, development, project management): designed the microservices architecture (LLM orchestrator, prompt engineering, RAG/GraphRAG, backend, frontend), led planning and the team, built OCR and RAG pipelines | Île-de-France |
 | Mar to Jul 2024 | Intelligent apps developer: computer-vision attendance system and a library management app, in a 6-developer agile team | Université Moulay Ismail · Meknès |
 | Apr to Jun 2023 | Web developer: internal project management / HR app and workflow automation | Majal Technologies · Rabat |
 
